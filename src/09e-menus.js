@@ -711,8 +711,6 @@ function menuInit() {
   lmMount($('scr-solo'), { pages: SOLO_PAGES, home: 'solo', col: $('soloList'), stage: $('soloStage'), panel: $('soloPanel'), preview: $('soloPrev'), preview2: $('soloPrev2'), title: $('scr-solo').querySelector('h2'), sub: $('soloSub'), screen: 'solo' });
   $('soloGo').addEventListener('click', () => menuLaunch({ online: false, map: Settings.map, deploy: () => startMatch() }));
   $('fsBtn').addEventListener('click', toggleFullscreen);
-  // code source public (licence MIT, README « Code source public ») : un bouton plutôt qu'un lien, pour que la manette l'atteigne
-  $('srcBtn').addEventListener('click', () => window.open('https://github.com/CoastalWebCuration/Riposte-Frontline-Source', '_blank', 'noopener'));
   mountClassPicker($('cpMenu'), 'menu'); mountClassPicker($('cpDeploy'), 'deploy'); mountClassPicker($('cpPause'), 'pause');
   mountOptions($('optMenu')); mountOptions($('optPause'));
   arsInit(); skinScreenInit(); skinRefresh();

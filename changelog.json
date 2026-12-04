@@ -4,11 +4,6 @@
     "date": "2026-10-25",
     "changes": [
       {
-        "t": "new",
-        "x": "Le code source du jeu est public, sous licence MIT. Le lien \"Code source\" en bas du menu principal y mène, chacun peut le lire et s'en servir pour ses propres jeux.",
-        "x_en": "The game's source code is public, under the MIT license. The \"Source code\" link at the bottom of the main menu leads to it, and anyone can read it and use it for their own games."
-      },
-      {
         "t": "fixed",
         "x": "Après une mort aux commandes du drone kamikaze ou dans un mecha, on réapparaît avec son arme en main.",
         "x_en": "After dying while flying the kamikaze drone or inside a mech, you now respawn with your weapon in hand."
